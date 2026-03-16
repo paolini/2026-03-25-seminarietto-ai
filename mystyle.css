@@ -62,3 +62,8 @@ i { font-style: oblique; color: var(--accent-color)}
     /* leggero bordo per separare dall'eventuale background scuro */
     border-bottom: 1px solid rgba(0,0,0,0.08);
 }
+
+/* rimuovi numero pagina */
+.reveal .slide-number {
+    display: none !important;
+}
