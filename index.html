@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seminario IA — Slide</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.4.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.4.0/dist/theme/moon.css" id="theme">
+    <link rel="stylesheet" href="mystyle.css">    
+    <style>
+      /* Piccola personalizzazione */
+      body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <h2>Seminarietto PHC: <br /> <b>AI e Ricerca Matematica</b></h2>
+          Pisa, 25 marzo 2026
+          <br/>
+          <small>Emanuele Paolini</small>
+        </section>
+
+        <section>
+          <img src="math.png" style="width: 80%" height="auto" />
+        </section>
+
+        <section>
+            <img src="title.png" />
+            <a href="https://arxiv.org/pdf/2601.22401">https://arxiv.org/pdf/2601.22401</a>
+        </section>
+
+        <section>
+            <p>
+                <b>Paul Erdős</b>, among the most prolific mathematicians of the 20th century, 
+                left a vast legacy of papers and unsolved conjectures. 
+                In 2023, <b>Thomas Bloom</b> launched 
+                <a href="https://erdosproblems.com">ErdosProblems.com</a>,
+                a centralized repository designed to catalog these conjectures 
+                and track progress on them. 
+                The database tracks <b>1,183</b> problems, 
+                with <b>491</b> (42%) classified as solved.
+            </p>
+        </section>
+
+        <section>
+            <img src="aletheia.png" />
+        </section>
+
+        <!--section>
+            <h3><b>Aletheia:</b> a specialized math research agent.</h3>
+            <p>
+                &ldquo;From December 2–9 (2025), we deployed a custom mathematics research agent 
+                built upon Gemini Deep Think, internally codenamed Aletheia at Google DeepMind, 
+                on the then-700 Erdős problems still marked as ‘Open’ in Bloom’s database. 
+                Crucially, Aletheia includes a (natural language) verifier mechanism 
+                that helped narrow the pool of problems to examine: 
+                from the original 700 problem prompts, 
+                212 responses came back as potentially correct.&rdquo;
+            </p>
+            <p>
+                <a href="https://arxiv.org/pdf/2602.10177v3">ArXiv</a>
+            </p>
+        </section-->
+        <section>
+          <p>
+          &ldquo;Perhaps surprisingly, 
+          the lengthiest and most arduous step of our effort was the final one 
+          of investigating whether the solutions were already in the literature, 
+          and whether they really addressed the intended problem.&rdquo;
+          </p>
+          <p>
+          <small>
+            &ldquo;Some question formulations were eventually found to have very subtle issues, 
+            tracing back to mistranscriptions or omissions in either the website 
+            or in the original writings of Erdős, rendering the problems too easy. 
+            Most of the time, however, it was due to notational/definitional convention 
+            ambiguity, as Aletheia had not been informed of the definitional conventions 
+            laid out on Bloom’s site, and so would commonly confuse different (valid) 
+            interpretations of technical terms.&rdquo;
+          </small>
+          </p>
+          <p>
+            <small>
+              &ldquo;Indeed, the number ‘13’ of meaningfully correct solutions 
+              was substantially higher before we undertook this final investigation 
+              (and the number ‘4’ of novel autonomous solutions was once as high as ‘9’), 
+              and it fell further after we circulated our solutions privately 
+              among external experts; 
+              all decreases came from issues of disentangling literature 
+              rather than issues of mathematical correctness.&rdquo;
+            </small>
+          </p>
+        </section>
+
+        <section>
+            <table>
+                <tbody>
+                    <tr><td><b>Problems Considered</b></td><td>700</td><td></td></tr>
+                    <tr><td><b>Candidate Solutions</b></td><td>200</td><td></td></tr>
+                    <tr><td><b>Correct Solutions</b></td><td>63</td><td></td></tr>
+                    <tr><td><b>Literature Identification</b></td><td>5</td><td><b><a href="https://erdosproblems.com/333">#333,</a> <a href="https://erdosproblems.com/591">#591,</a> <a href="https://erdosproblems.com/705">#705,</a> <a href="https://erdosproblems.com/992">#992,</a> <a href="https://erdosproblems.com/1105">#1105</a></b></td></tr>
+                    <tr><td><b>Independent Rediscovery</b></td><td>4</td><td><b><a href="https://erdosproblems.com/397">#397,</a> <a href="https://erdosproblems.com/659">#659,</a> <a href="https://erdosproblems.com/935">#935,</a> <a href="https://erdosproblems.com/1089">#1089</a></b></td></tr>
+                    <tr><td><b>Partial Solution</b></td><td>2</td><td><b><a href="https://erdosproblems.com/654">#654,</a> <a href="https://erdosproblems.com/1040">#1040</a></b></td></tr>
+                    <tr><td><b>Autonomous Resolution</b></td><td>2</td><td><b><a href="https://erdosproblems.com/652">#652,</a> <a href="https://erdosproblems.com/1051">#1051</a></b></td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+          <h3>Autonomous Resolution: 
+            <a href="https://www.erdosproblems.com/652">#652</a>,
+            <a href="https://www.erdosproblems.com/1051">#1051</a>
+          </h3>
+          <img src="652.png" />
+          <img src="1051.png" />
+        </section>
+
+        <section>
+          <h3>Partial solutions:
+            <a href="https://www.erdosproblems.com/654">#654</a>,
+            <a href="https://www.erdosproblems.com/1040">#1040</a>,
+          </h3>
+          <img src="654.png" />
+          <img src="1040.png" />
+        </section>
+
+        <section>
+          <p><small>
+            &ldquo;previous AI-assisted work on Erdős problems 1026, 397, 333, and 281 
+            was discovered, after initial announcements of novelty, 
+            be redundant with the literature. 
+            To the outside observer, <b>this may present a misleading impression of 
+            mathematics research:</b> 
+            in the authors’ experience, it is very unusual for human-generated results 
+            to be redundant in this manner (in the modern era of communication). 
+            One reason why it seems to be happening so frequently with AI-generated work 
+            on Erdős problems is that <b>the solutions are so simple 
+            that they would not attract attention if they originated from humans.</b> 
+            For instance, Erdős-1089 is answered by an offhand remark in a 1981 paper [BB81], 
+            where the authors seemed unaware that they had resolved an Erdős problem.&rdquo;
+          </small>
+          </p>
+          </section>
+        </p>
+
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.4.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.4.0/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.4.0/plugin/highlight/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        slideNumber: true,
+        transition: 'slide',
+        plugins: [ RevealMarkdown, RevealHighlight ]
+      });
+    </script>
+  </body>
+</html>
